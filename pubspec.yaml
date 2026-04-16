@@ -1,0 +1,53 @@
+name: town_square
+description: Локальные события и встречи в твоём городе
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Основные пакеты проекта
+  go_router: ^14.8.1
+  flutter_riverpod: ^2.6.1
+  image_picker: ^1.1.2
+  shared_preferences: ^2.3.0
+  intl: ^0.19.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  share_plus: ^10.0.0
+  flex_color_scheme: ^8.4.0
+  google_fonts: ^6.2.1
+
+  # Бесплатная карта
+  flutter_map: ^7.0.0
+  latlong2: ^0.9.0
+  flutter_map_marker_cluster: ^1.4.0
+
+  # Пакеты, которые были раньше
+  dio: ^5.7.0
+  envied: ^1.2.1
+  get_storage: ^2.1.1
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.0
+  cloud_firestore: ^5.4.0
+  google_maps_flutter: ^2.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.4.12
+  freezed: ^2.5.7
+  freezed_annotation: ^2.4.1
+  envied_generator: ^1.1.1
+  flutter_launcher_icons: ^0.13.1   # ← Добавлено для генерации иконки
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/icons/icon.png
